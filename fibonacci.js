@@ -29,6 +29,9 @@ console.log(fibonacci2(15))
 
 // 3rd patry 
 // drop
+// back up and recover; 
 
-// back up and recover;
-
+// rebase;
+// same branch name; in d
+// drop;
+// senarios, ... 
