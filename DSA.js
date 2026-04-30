@@ -60,3 +60,14 @@ if(num <=1){
 
 let resultPrime = numPrime ? `${num} is a prime number`: `${num} is a not prime number`
 console.log(resultPrime)
+
+let array = [1,2,3,4,6];
+let n = 6;
+
+let total = n* (n+1) / 2;
+let sum = 0;
+for(let i=0; i<array.length; i++){
+    sum += array[i]
+}
+let missingNumber = total - sum;
+console.log(missingNumber)
